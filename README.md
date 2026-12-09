@@ -8,18 +8,35 @@ Forked from [naddison36/sol2uml](https://github.com/naddison36/sol2uml) at commi
 
 ## Current examples
 
-The inheritance diagram below shows how the local [`ExampleToken`](./tests/contracts/current/ExampleToken.sol) extends `ERC20` and `Ownable` from [OpenZeppelin Contracts 5.7.0](https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.7.0). The diagram shows contracts and interfaces with member lists hidden.
+Both fixtures extend `Ownable` from [OpenZeppelin Contracts 5.7.0](https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.7.0). The inheritance diagrams hide member lists so you can compare the ERC-20 and ERC-721 hierarchies.
 
-![ExampleToken inheritance through ERC20 and Ownable from OpenZeppelin Contracts 5.7.0](./examples/current/ExampleTokenInheritance.svg)
+### ExampleToken (ERC-20)
+
+![ExampleToken inheritance through ERC20 and Ownable](./examples/current/ExampleTokenInheritance.svg)
 
 <details>
-<summary>Full ERC20 class diagram</summary>
+<summary>Full ExampleToken class diagram</summary>
 
-![Full ERC20 class diagram from OpenZeppelin Contracts 5.7.0](./examples/OpenZeppelinERC20.svg)
+![Full ExampleToken class diagram](./examples/current/ExampleToken.svg)
+
+[Solidity fixture](./tests/contracts/current/ExampleToken.sol) · [Standalone ERC20 class diagram](./examples/OpenZeppelinERC20.svg)
 
 </details>
 
-The [example gallery](./examples/README.md) also includes ERC721, AccessControl, ERC-4626, and ERC-4337. Run `pnpm run examples:build` to regenerate the diagrams offline with the pinned dependencies. The [generator](./scripts/generate-examples.cjs) checks installed package versions and expected class names.
+### ExampleNft (ERC-721)
+
+![ExampleNft inheritance through ERC721 and Ownable](./examples/current/ExampleNftInheritance.svg)
+
+<details>
+<summary>Full ExampleNft class diagram</summary>
+
+![Full ExampleNft class diagram](./examples/current/ExampleNft.svg)
+
+[Solidity fixture](./tests/contracts/current/ExampleNft.sol) · [Standalone ERC721 class diagram](./examples/current/OpenZeppelinERC721.svg)
+
+</details>
+
+The [example gallery](./examples/README.md) also includes AccessControl, ERC-4626, and ERC-4337. Run `pnpm run examples:build` to regenerate the diagrams offline with the pinned dependencies. The [generator](./scripts/generate-examples.cjs) checks installed package versions and expected class names.
 
 The storage gallery includes regenerated local contract layouts, the file-level storage fixture, and inheritance fixtures. Historical explorer and RPC snapshots remain in the archive sections with their source addresses; they are not regenerated as current examples.
 
