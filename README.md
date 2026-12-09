@@ -8,11 +8,18 @@ Forked from [naddison36/sol2uml](https://github.com/naddison36/sol2uml) at commi
 
 ## Current examples
 
-The [example gallery](./examples/README.md) leads with diagrams generated offline from the checked-in Solidity fixtures and the exact package versions installed by this repository. Regenerate them with `pnpm run examples:build`; the command builds the CLI and runs [`scripts/generate-examples.cjs`](./scripts/generate-examples.cjs). The generator checks the installed package versions and expected class names before it exits successfully.
+The inheritance diagram below shows how the local [`ExampleToken`](./tests/contracts/current/ExampleToken.sol) extends `ERC20` and `Ownable` from [OpenZeppelin Contracts 5.7.0](https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.7.0). The diagram shows contracts and interfaces with member lists hidden.
 
-Current OpenZeppelin diagrams use the stable [5.6.1 release](https://github.com/OpenZeppelin/openzeppelin-contracts/tree/v5.6.1/contracts). The ERC20 example is shown below; the gallery also includes ERC721, AccessControl, ERC-4626, and ERC-4337 examples.
+![ExampleToken inheritance through ERC20 and Ownable from OpenZeppelin Contracts 5.7.0](./examples/current/ExampleTokenInheritance.svg)
 
-![OpenZeppelin ERC20 from OpenZeppelin Contracts 5.6.1](./examples/OpenZeppelinERC20.svg)
+<details>
+<summary>Full ERC20 class diagram</summary>
+
+![Full ERC20 class diagram from OpenZeppelin Contracts 5.7.0](./examples/OpenZeppelinERC20.svg)
+
+</details>
+
+The [example gallery](./examples/README.md) also includes ERC721, AccessControl, ERC-4626, and ERC-4337. Run `pnpm run examples:build` to regenerate the diagrams offline with the pinned dependencies. The [generator](./scripts/generate-examples.cjs) checks installed package versions and expected class names.
 
 The storage gallery includes regenerated local contract layouts, the file-level storage fixture, and inheritance fixtures. Historical explorer and RPC snapshots remain in the archive sections with their source addresses; they are not regenerated as current examples.
 
@@ -128,7 +135,7 @@ Maintainers can create patch, minor, and major releases with `pnpm release patch
 
 The maintained source is grouped by responsibility: `ast/` and `imports/` for parsing, `model/` and `classes/` for UML classes and class-graph operations, `storage/` and `slot-values/` for storage layout and on-chain values, `explorer/`, `filesystem/`, `parsing/`, and `network/` for source and node access, `diagram/` and `output/` for DOT generation, rendering, and file writing, `diff/` for source comparison, and `cli/` for commands. Existing top-level and deep module paths remain compatibility facades, including `lib/diff`.
 
-Development tooling and the CLI runtime require Node.js 24 or newer. TypeScript stays on 6.0 for compatibility with the current test and lint peers. Commander stays on 12 to preserve documented multi-character short flags. OpenZeppelin examples and fixtures use the stable 5.6.1 release; the checked-in Account Abstraction diagrams use contracts 0.8.0.
+Development tooling and the CLI runtime require Node.js 24 or newer. TypeScript stays on 6.0 for compatibility with the current test and lint peers. Commander stays on 12 to preserve documented multi-character short flags. OpenZeppelin examples and fixtures use the pinned 5.7.0 release; the checked-in Account Abstraction diagrams use contracts 0.8.0.
 
 Solidity 0.8 fixtures and inline test sources use the exact `pragma solidity 0.8.38;` declaration. Older fixture families remain for legacy source parsing, and Explorer integration tests retain the compiler versions of their actual deployed contracts.
 
