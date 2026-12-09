@@ -1,5 +1,7 @@
 # sol2uml-light
 
+[![npm version](https://img.shields.io/npm/v/sol2uml-light.svg)](https://www.npmjs.com/package/sol2uml-light)
+
 sol2uml-light is a standalone Solidity visualization CLI. The [Solidity Agent Toolkit repository](https://github.com/whackur/solidity-agent-toolkit) also ships it as a separately tracked package copy. This package generates UML class and storage-layout diagrams from Solidity sources, flattens verified contracts, and compares contract source. It is a Node.js 24+ CommonJS package. SVG is the default output; PNG rendering uses [@resvg/resvg-js](https://github.com/thx/resvg-js) without installing or launching a browser.
 
 Forked from [naddison36/sol2uml](https://github.com/naddison36/sol2uml) at commit [`38090363ccc0220376a87bff8ac0964f6616d8f6`](https://github.com/naddison36/sol2uml/tree/38090363ccc0220376a87bff8ac0964f6616d8f6) by importing an archive; the import did not include upstream Git history. The upstream MIT license and copyright notice are preserved in [LICENSE](./LICENSE).
