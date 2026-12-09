@@ -45,7 +45,7 @@ fs.appendFileSync(process.env.MOCK_LOG, JSON.stringify({ command, args }) + '\\n
 const output = (value) => process.stdout.write(value + '\\n')
 if (command === 'status') { if (process.env.MOCK_DIRTY === '1') output('?? dirty.txt'); process.exit(0) }
 if (command === 'branch') { output(process.env.MOCK_BRANCH || 'main'); process.exit(0) }
-if (command === 'remote' && args[0] === 'get-url') { output(process.env.MOCK_REMOTE || 'https://github.com/whackur/sol2uml-ligth.git'); process.exit(0) }
+if (command === 'remote' && args[0] === 'get-url') { output(process.env.MOCK_REMOTE || 'https://github.com/whackur/sol2uml-light.git'); process.exit(0) }
 if (command === 'fetch') process.exit(0)
 if (command === 'rev-parse') { output(args[0] === 'HEAD' ? (process.env.MOCK_HEAD || 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa') : (process.env.MOCK_REMOTE_MAIN || 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa')); process.exit(0) }
 if (command === 'show-ref') process.exit(process.env.MOCK_LOCAL_TAG === '1' ? 0 : 1)
@@ -251,14 +251,14 @@ function createCiFixture() {
     writeFileSync(packagePath, JSON.stringify({
         name: 'sol2uml-light',
         version,
-        repository: { url: 'git+https://github.com/whackur/sol2uml-ligth.git' },
+        repository: { url: 'git+https://github.com/whackur/sol2uml-light.git' },
     }))
     writeFileSync(copiedScript, readFileSync(releaseCiScript))
     installExecutable(path.join(bin, 'git'), `
 const fs = require('node:fs')
 const [command, ...args] = process.argv.slice(2)
 fs.appendFileSync(process.env.MOCK_LOG, JSON.stringify({ command, args }) + '\\n')
-if (command === 'remote' && args[0] === 'get-url') { process.stdout.write('https://github.com/whackur/sol2uml-ligth.git\\n'); process.exit(0) }
+if (command === 'remote' && args[0] === 'get-url') { process.stdout.write('https://github.com/whackur/sol2uml-light.git\\n'); process.exit(0) }
 if (command === 'fetch') process.exit(0)
 if (command === 'rev-parse') { process.stdout.write((process.env.MOCK_SHA || '') + '\\n'); process.exit(0) }
 if (command === 'merge-base') process.exit(process.env.MOCK_ANCESTOR === '1' ? 0 : 1)

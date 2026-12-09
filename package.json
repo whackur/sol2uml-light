@@ -83,10 +83,10 @@
     ],
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/whackur/sol2uml-ligth.git"
+        "url": "git+https://github.com/whackur/sol2uml-light.git"
     },
-    "homepage": "https://github.com/whackur/sol2uml-ligth#readme",
+    "homepage": "https://github.com/whackur/sol2uml-light#readme",
     "bugs": {
-        "url": "https://github.com/whackur/sol2uml-ligth/issues"
+        "url": "https://github.com/whackur/sol2uml-light/issues"
     }
 }
