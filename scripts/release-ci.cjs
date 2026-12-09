@@ -8,7 +8,7 @@ const { tmpdir } = require('node:os')
 const path = require('node:path')
 
 const ROOT = path.resolve(__dirname, '..')
-const REPOSITORY = 'whackur/sol2uml-ligth'
+const REPOSITORY = 'whackur/sol2uml-light'
 const VERSION_PATTERN = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/
 
 function run(command, args, options = {}) {
@@ -75,7 +75,7 @@ function verifyTag() {
 
     const remote = run('git', ['remote', 'get-url', 'origin']).stdout.trim()
     expect(
-        /^https:\/\/github\.com\/whackur\/sol2uml-ligth(?:\.git)?$/i.test(remote),
+        /^https:\/\/github\.com\/whackur\/sol2uml-light(?:\.git)?$/i.test(remote),
         `origin must point to https://github.com/${REPOSITORY}.git`,
     )
 

@@ -14,7 +14,7 @@ The broader package diagram is [OpenZeppelinAll.svg](./OpenZeppelinAll.svg). The
 
 ### Local token, NFT, and vault fixtures
 
-These diagrams are generated from [`tests/contracts/current`](../tests/contracts/current) and the installed OpenZeppelin 5.7.0 dependency. Class diagrams show imported inheritance; storage diagrams show layout derived from the local Solidity source. The [ExampleToken inheritance diagram](./current/ExampleTokenInheritance.svg) hides member lists for a compact overview.
+These diagrams are generated from [`tests/contracts/current`](../tests/contracts/current) and the installed OpenZeppelin 5.7.0 dependency. Class diagrams show imported inheritance; storage diagrams show layout derived from the local Solidity source. The [ExampleToken](./current/ExampleTokenInheritance.svg) and [ExampleNft](./current/ExampleNftInheritance.svg) inheritance diagrams hide member lists for a compact overview.
 
 | Fixture                       | Class diagram                                             | Storage diagram                                                    |
 | ----------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------ |

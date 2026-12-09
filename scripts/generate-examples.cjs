@@ -171,23 +171,34 @@ function main() {
         ),
     )
 
-    generated.push(
-        classDiagram(
-            fixtureSources,
-            [
-                '--baseContractNames',
-                'ExampleToken',
-                '--hideVariables',
-                '--hideFunctions',
-                '--hideEnums',
-                '--hideStructs',
-                '--hideLibraries',
-                '--hideDepFunctions',
-            ],
-            'examples/current/ExampleTokenInheritance.svg',
-            ['ExampleToken', 'ERC20', 'Ownable', 'Context', 'IERC20'],
-        ),
-    )
+    for (const [contractName, tokenStandard, tokenInterface] of [
+        ['ExampleToken', 'ERC20', 'IERC20'],
+        ['ExampleNft', 'ERC721', 'IERC721'],
+    ]) {
+        generated.push(
+            classDiagram(
+                fixtureSources,
+                [
+                    '--baseContractNames',
+                    contractName,
+                    '--hideVariables',
+                    '--hideFunctions',
+                    '--hideEnums',
+                    '--hideStructs',
+                    '--hideLibraries',
+                    '--hideDepFunctions',
+                ],
+                `examples/current/${contractName}Inheritance.svg`,
+                [
+                    contractName,
+                    tokenStandard,
+                    tokenInterface,
+                    'Ownable',
+                    'Context',
+                ],
+            ),
+        )
+    }
 
     for (const [contractName, fileName, classIncludes, storageIncludes] of [
         [

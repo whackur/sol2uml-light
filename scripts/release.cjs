@@ -5,7 +5,7 @@ const { spawnSync } = require('node:child_process')
 const { readFileSync } = require('node:fs')
 const path = require('node:path')
 
-const REPOSITORY = 'whackur/sol2uml-ligth'
+const REPOSITORY = 'whackur/sol2uml-light'
 const ROOT = path.resolve(__dirname, '..')
 
 function run(command, args, options = {}) {
