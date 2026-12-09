@@ -495,9 +495,9 @@
 <text text-anchor="start" x="3967.11" y="-1100.1" font-family="Times,serif" font-size="10.00">call</text>
 <text text-anchor="start" x="3967.11" y="-1088.1" font-family="Times,serif" font-size="10.00">getReturnData</text>
 </g>
-<!-- 168 -->
+<!-- 179 -->
 <g id="node27" class="node">
-<title>168</title>
+<title>179</title>
 <polygon fill="#f2f2f2" stroke="black" points="4683.16,-967.5 4683.16,-1226.7 4983.05,-1226.7 4983.05,-967.5 4683.16,-967.5"/>
 <text text-anchor="middle" x="4833.11" y="-1210.1" font-family="Times,serif" font-size="14.00">&lt;&lt;Abstract&gt;&gt;</text>
 <text text-anchor="middle" x="4833.11" y="-1193.3" font-family="Times,serif" font-size="14.00">ReentrancyGuardTransient</text>
@@ -516,15 +516,15 @@
 <text text-anchor="start" x="4691.16" y="-992.5" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&lt;&lt;modifier&gt;&gt; nonReentrant()</text>
 <text text-anchor="start" x="4691.16" y="-975.7" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&lt;&lt;modifier&gt;&gt; nonReentrantView()</text>
 </g>
-<!-- 7&#45;&gt;168 -->
+<!-- 7&#45;&gt;179 -->
 <g id="edge8" class="edge">
-<title>7&#45;&gt;168</title>
+<title>7&#45;&gt;179</title>
 <path fill="none" stroke="black" d="M3385.3,-523.75C3715.36,-604.08 4169.13,-721.79 4561.11,-849.4 4610.08,-865.34 4627.59,-860.93 4669.11,-891.4 4689.8,-906.59 4709.33,-925.01 4727.21,-944.51"/>
 <polygon fill="none" stroke="black" points="4719.43,-951.56 4747.04,-967.31 4735.28,-937.78 4719.43,-951.56"/>
 </g>
-<!-- 258 -->
+<!-- 275 -->
 <g id="node39" class="node">
-<title>258</title>
+<title>275</title>
 <polygon fill="#f2f2f2" stroke="black" points="5365.9,-891.9 5365.9,-1302.3 6202.31,-1302.3 6202.31,-891.9 5365.9,-891.9"/>
 <text text-anchor="middle" x="5784.11" y="-1285.7" font-family="Times,serif" font-size="14.00">&lt;&lt;Abstract&gt;&gt;</text>
 <text text-anchor="middle" x="5784.11" y="-1268.9" font-family="Times,serif" font-size="14.00">EIP712</text>
@@ -552,15 +552,15 @@
 <text text-anchor="start" x="5373.9" y="-916.9" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;constructor(name: string, version: string)</text>
 <text text-anchor="start" x="5373.9" y="-900.1" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;eip712Domain(): (fields: bytes1, name: string, version: string, chainId: uint256, verifyingContract: address, salt: bytes32, extensions: uint256[])</text>
 </g>
-<!-- 7&#45;&gt;258 -->
+<!-- 7&#45;&gt;275 -->
 <g id="edge10" class="edge">
-<title>7&#45;&gt;258</title>
+<title>7&#45;&gt;275</title>
 <path fill="none" stroke="black" d="M3385.44,-518.65C3804.88,-612.45 4441.14,-756.96 4992.11,-891.4 5103.88,-918.67 5224.22,-949.18 5336.52,-978.15"/>
 <polygon fill="none" stroke="black" points="5333.98,-988.34 5365.65,-985.68 5339.23,-968.01 5333.98,-988.34"/>
 </g>
-<!-- 261 -->
+<!-- 278 -->
 <g id="node40" class="node">
-<title>261</title>
+<title>278</title>
 <polygon fill="#f2f2f2" stroke="black" points="6645.75,-1519.9 6645.75,-1720.7 7540.46,-1720.7 7540.46,-1519.9 6645.75,-1519.9"/>
 <text text-anchor="middle" x="7093.11" y="-1704.1" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="7093.11" y="-1687.3" font-family="Times,serif" font-size="14.00">MessageHashUtils</text>
@@ -575,28 +575,28 @@
 <text text-anchor="start" x="6653.75" y="-1544.9" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;toDomainSeparator(fields: bytes1, nameHash: bytes32, versionHash: bytes32, chainId: uint256, verifyingContract: address, salt: bytes32): (hash: bytes32)</text>
 <text text-anchor="start" x="6653.75" y="-1528.1" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;toDomainTypeHash(fields: bytes1): (hash: bytes32)</text>
 </g>
-<!-- 7&#45;&gt;261 -->
+<!-- 7&#45;&gt;278 -->
 <g id="edge17" class="edge">
-<title>7&#45;&gt;261</title>
+<title>7&#45;&gt;278</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M3385.6,-452.38C4166.51,-517.97 5714.17,-671.43 6211.11,-891.4 6543.73,-1038.63 6852.02,-1347.96 7000.43,-1511.95"/>
 <polygon fill="black" stroke="black" points="6998.07,-1514.57 7007.37,-1519.64 7003.27,-1509.88 6998.07,-1514.57"/>
 <text text-anchor="start" x="6794.11" y="-1094.1" font-family="Times,serif" font-size="10.00">toTypedDataHash</text>
 </g>
-<!-- 272 -->
+<!-- 289 -->
 <g id="node41" class="node">
-<title>272</title>
-<polygon fill="#f2f2f2" stroke="black" points="7446.44,-1055.5 7446.44,-1138.7 7719.78,-1138.7 7719.78,-1055.5 7446.44,-1055.5"/>
-<text text-anchor="middle" x="7583.11" y="-1122.1" font-family="Times,serif" font-size="14.00">&lt;&lt;Abstract&gt;&gt;</text>
-<text text-anchor="middle" x="7583.11" y="-1105.3" font-family="Times,serif" font-size="14.00">ERC165</text>
-<polyline fill="none" stroke="black" points="7446.44,-1097.1 7719.78,-1097.1 "/>
-<text text-anchor="start" x="7454.44" y="-1080.5" font-family="Times,serif" font-size="14.00">Public:</text>
-<text text-anchor="start" x="7454.44" y="-1063.7" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;supportsInterface(interfaceId: bytes4): bool</text>
+<title>289</title>
+<polygon fill="#f2f2f2" stroke="black" points="7456.44,-1055.5 7456.44,-1138.7 7729.78,-1138.7 7729.78,-1055.5 7456.44,-1055.5"/>
+<text text-anchor="middle" x="7593.11" y="-1122.1" font-family="Times,serif" font-size="14.00">&lt;&lt;Abstract&gt;&gt;</text>
+<text text-anchor="middle" x="7593.11" y="-1105.3" font-family="Times,serif" font-size="14.00">ERC165</text>
+<polyline fill="none" stroke="black" points="7456.44,-1097.1 7729.78,-1097.1 "/>
+<text text-anchor="start" x="7464.44" y="-1080.5" font-family="Times,serif" font-size="14.00">Public:</text>
+<text text-anchor="start" x="7464.44" y="-1063.7" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;supportsInterface(interfaceId: bytes4): bool</text>
 </g>
-<!-- 7&#45;&gt;272 -->
+<!-- 7&#45;&gt;289 -->
 <g id="edge9" class="edge">
-<title>7&#45;&gt;272</title>
-<path fill="none" stroke="black" d="M3385.31,-427.34C4139.16,-453.39 5679.82,-542.89 6944.11,-849.4 7135.43,-895.78 7346.52,-985.34 7471.8,-1042.84"/>
-<polygon fill="none" stroke="black" points="7467.46,-1052.39 7499.09,-1055.48 7476.28,-1033.34 7467.46,-1052.39"/>
+<title>7&#45;&gt;289</title>
+<path fill="none" stroke="black" d="M3385.35,-428.74C4137.87,-456.76 5674.34,-548.97 6937.11,-849.4 7133.13,-896.04 7350.05,-985.57 7478.81,-1042.98"/>
+<polygon fill="none" stroke="black" points="7474.8,-1052.69 7506.46,-1055.43 7483.41,-1033.54 7474.8,-1052.69"/>
 </g>
 <!-- 8&#45;&gt;7 -->
 <g id="edge3" class="edge">
@@ -803,9 +803,9 @@
 <path fill="none" stroke="black" d="M844.11,-1662.34C844.11,-1753.8 844.11,-1978.37 844.11,-2131.34"/>
 <polygon fill="black" stroke="black" points="844.11,-2131.6 848.11,-2137.6 844.11,-2143.6 840.11,-2137.6 844.11,-2131.6"/>
 </g>
-<!-- 89 -->
+<!-- 100 -->
 <g id="node24" class="node">
-<title>89</title>
+<title>100</title>
 <polygon fill="#f2f2f2" stroke="black" points="5364.15,-1561.9 5364.15,-1678.7 6204.06,-1678.7 6204.06,-1561.9 5364.15,-1561.9"/>
 <text text-anchor="middle" x="5784.11" y="-1662.1" font-family="Times,serif" font-size="14.00">&lt;&lt;Interface&gt;&gt;</text>
 <text text-anchor="middle" x="5784.11" y="-1645.3" font-family="Times,serif" font-size="14.00">IERC5267</text>
@@ -815,9 +815,9 @@
 <text text-anchor="start" x="5372.15" y="-1586.9" font-family="Times,serif" font-size="14.00">Public:</text>
 <text text-anchor="start" x="5372.15" y="-1570.1" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&lt;&lt;event&gt;&gt; EIP712DomainChanged()</text>
 </g>
-<!-- 148 -->
+<!-- 153 -->
 <g id="node25" class="node">
-<title>148</title>
+<title>153</title>
 <polygon fill="#f2f2f2" stroke="black" points="6827.12,-2683.3 6827.12,-3102.5 7385.1,-3102.5 7385.1,-2683.3 6827.12,-2683.3"/>
 <text text-anchor="middle" x="7106.11" y="-3085.9" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="7106.11" y="-3069.1" font-family="Times,serif" font-size="14.00">Bytes</text>
@@ -845,9 +845,9 @@
 <text text-anchor="start" x="6835.12" y="-2708.3" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;reverseBytes2(value: bytes2): bytes2</text>
 <text text-anchor="start" x="6835.12" y="-2691.5" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;clz(buffer: bytes): uint256</text>
 </g>
-<!-- 275 -->
+<!-- 292 -->
 <g id="node43" class="node">
-<title>275</title>
+<title>292</title>
 <polygon fill="#f2f2f2" stroke="black" points="6905.26,-3163.5 6905.26,-3851.5 7406.96,-3851.5 7406.96,-3163.5 6905.26,-3163.5"/>
 <text text-anchor="middle" x="7156.11" y="-3834.9" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="7156.11" y="-3818.1" font-family="Times,serif" font-size="14.00">Math</text>
@@ -891,17 +891,17 @@
 <text text-anchor="start" x="6913.26" y="-3188.5" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;unsignedRoundsUp(rounding: Rounding): bool</text>
 <text text-anchor="start" x="6913.26" y="-3171.7" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;clz(x: uint256): uint256</text>
 </g>
-<!-- 148&#45;&gt;275 -->
+<!-- 153&#45;&gt;292 -->
 <g id="edge54" class="edge">
-<title>148&#45;&gt;275</title>
+<title>153&#45;&gt;292</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M7123.14,-3102.58C7124.49,-3119.1 7125.87,-3136.05 7127.27,-3153.19"/>
 <polygon fill="black" stroke="black" points="7123.8,-3153.63 7128.1,-3163.31 7130.77,-3153.06 7123.8,-3153.63"/>
 <text text-anchor="start" x="7126.11" y="-3136" font-family="Times,serif" font-size="10.00">clz</text>
 <text text-anchor="start" x="7126.11" y="-3124" font-family="Times,serif" font-size="10.00">min</text>
 </g>
-<!-- 162 -->
+<!-- 169 -->
 <g id="node26" class="node">
-<title>162</title>
+<title>169</title>
 <polygon fill="#f2f2f2" stroke="black" points="6904.23,-4341.7 6904.23,-4617.7 7193.98,-4617.7 7193.98,-4341.7 6904.23,-4341.7"/>
 <text text-anchor="middle" x="7049.11" y="-4601.1" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="7049.11" y="-4584.3" font-family="Times,serif" font-size="14.00">Panic</text>
@@ -921,9 +921,9 @@
 <text text-anchor="start" x="6912.23" y="-4366.7" font-family="Times,serif" font-size="14.00">Internal:</text>
 <text text-anchor="start" x="6912.23" y="-4349.9" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;panic(code: uint256)</text>
 </g>
-<!-- 181 -->
+<!-- 193 -->
 <g id="node38" class="node">
-<title>181</title>
+<title>193</title>
 <polygon fill="#f2f2f2" stroke="black" points="5084.43,-1461.1 5084.43,-1779.5 5345.79,-1779.5 5345.79,-1461.1 5084.43,-1461.1"/>
 <text text-anchor="middle" x="5215.11" y="-1762.9" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="5215.11" y="-1746.1" font-family="Times,serif" font-size="14.00">TransientSlot</text>
@@ -945,18 +945,18 @@
 <text text-anchor="start" x="5092.43" y="-1486.1" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;tload(slot: Int256Slot): (value: int256)</text>
 <text text-anchor="start" x="5092.43" y="-1469.3" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;tstore(slot: Int256Slot, value: int256)</text>
 </g>
-<!-- 168&#45;&gt;181 -->
+<!-- 179&#45;&gt;193 -->
 <g id="edge55" class="edge">
-<title>168&#45;&gt;181</title>
+<title>179&#45;&gt;193</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M4930,-1226.9C4974.49,-1286.38 5027.78,-1358.06 5075.11,-1423 5082.21,-1432.74 5089.49,-1442.78 5096.81,-1452.92"/>
 <polygon fill="black" stroke="black" points="5094,-1455 5102.68,-1461.06 5099.67,-1450.91 5094,-1455"/>
 <text text-anchor="start" x="5056.11" y="-1371.9" font-family="Times,serif" font-size="10.00">asBoolean</text>
 <text text-anchor="start" x="5056.11" y="-1359.9" font-family="Times,serif" font-size="10.00">tload</text>
 <text text-anchor="start" x="5056.11" y="-1347.9" font-family="Times,serif" font-size="10.00">tstore</text>
 </g>
-<!-- 170 -->
+<!-- 181 -->
 <g id="node28" class="node">
-<title>170</title>
+<title>181</title>
 <polygon fill="#f2f2f2" stroke="black" points="6222.1,-1515.9 6222.1,-1724.7 6628.12,-1724.7 6628.12,-1515.9 6222.1,-1515.9"/>
 <text text-anchor="middle" x="6425.11" y="-1708.1" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="6425.11" y="-1691.3" font-family="Times,serif" font-size="14.00">ShortStrings</text>
@@ -972,9 +972,9 @@
 <text text-anchor="start" x="6230.1" y="-1540.9" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;toStringWithFallback(value: ShortString, store: string): string</text>
 <text text-anchor="start" x="6230.1" y="-1524.1" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;byteLengthWithFallback(value: ShortString, store: string): uint256</text>
 </g>
-<!-- 172 -->
+<!-- 184 -->
 <g id="node29" class="node">
-<title>172</title>
+<title>184</title>
 <polygon fill="#f2f2f2" stroke="black" points="6262.71,-2177.5 6262.71,-2395.1 6557.51,-2395.1 6557.51,-2177.5 6262.71,-2177.5"/>
 <text text-anchor="middle" x="6410.11" y="-2378.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="6410.11" y="-2361.7" font-family="Times,serif" font-size="14.00">StorageSlot</text>
@@ -990,163 +990,163 @@
 <text text-anchor="start" x="6270.71" y="-2202.5" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;getBytesSlot(slot: bytes32): (r: BytesSlot)</text>
 <text text-anchor="start" x="6270.71" y="-2185.7" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;getBytesSlot(store: bytes): (r: BytesSlot)</text>
 </g>
-<!-- 170&#45;&gt;172 -->
+<!-- 181&#45;&gt;184 -->
 <g id="edge56" class="edge">
-<title>170&#45;&gt;172</title>
+<title>181&#45;&gt;184</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6422.77,-1725.05C6420.06,-1844.91 6415.61,-2041.69 6412.78,-2167.28"/>
 <polygon fill="black" stroke="black" points="6409.27,-2167.25 6412.55,-2177.32 6416.27,-2167.41 6409.27,-2167.25"/>
 <text text-anchor="start" x="6421.11" y="-1874.7" font-family="Times,serif" font-size="10.00">getStringSlot</text>
 </g>
-<!-- 173 -->
+<!-- 185 -->
 <g id="node30" class="node">
-<title>173</title>
+<title>185</title>
 <polygon fill="#f2f2f2" stroke="black" points="6030.26,-2859.7 6030.26,-2926.1 6125.96,-2926.1 6125.96,-2859.7 6030.26,-2859.7"/>
 <text text-anchor="middle" x="6078.11" y="-2909.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Struct&gt;&gt;</text>
 <text text-anchor="middle" x="6078.11" y="-2892.7" font-family="Times,serif" font-size="14.00">AddressSlot</text>
 <polyline fill="none" stroke="black" points="6030.26,-2884.5 6125.96,-2884.5 "/>
 <text text-anchor="start" x="6038.26" y="-2867.9" font-family="Times,serif" font-size="14.00">value: address</text>
 </g>
-<!-- 172&#45;&gt;173 -->
+<!-- 184&#45;&gt;185 -->
 <g id="edge64" class="edge">
-<title>172&#45;&gt;173</title>
+<title>184&#45;&gt;185</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6311.73,-2395.15C6250.25,-2471.29 6173.85,-2578.04 6125.11,-2682.8 6099.63,-2737.57 6084.07,-2806 6078.24,-2849.34"/>
 <polygon fill="black" stroke="black" points="6074.74,-2849.18 6077,-2859.53 6081.68,-2850.03 6074.74,-2849.18"/>
 </g>
-<!-- 174 -->
+<!-- 186 -->
 <g id="node31" class="node">
-<title>174</title>
+<title>186</title>
 <polygon fill="#f2f2f2" stroke="black" points="6143.5,-2859.7 6143.5,-2926.1 6228.72,-2926.1 6228.72,-2859.7 6143.5,-2859.7"/>
 <text text-anchor="middle" x="6186.11" y="-2909.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Struct&gt;&gt;</text>
 <text text-anchor="middle" x="6186.11" y="-2892.7" font-family="Times,serif" font-size="14.00">BooleanSlot</text>
 <polyline fill="none" stroke="black" points="6143.5,-2884.5 6228.72,-2884.5 "/>
 <text text-anchor="start" x="6151.5" y="-2867.9" font-family="Times,serif" font-size="14.00">value: bool</text>
 </g>
-<!-- 172&#45;&gt;174 -->
+<!-- 184&#45;&gt;186 -->
 <g id="edge65" class="edge">
-<title>172&#45;&gt;174</title>
+<title>184&#45;&gt;186</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6349.31,-2395.26C6310.63,-2473.65 6261.81,-2583.04 6228.11,-2682.8 6209,-2739.38 6193.87,-2806.81 6187.39,-2849.49"/>
 <polygon fill="black" stroke="black" points="6183.91,-2849.13 6185.97,-2859.53 6190.84,-2850.12 6183.91,-2849.13"/>
 </g>
-<!-- 175 -->
+<!-- 187 -->
 <g id="node32" class="node">
-<title>175</title>
+<title>187</title>
 <polygon fill="#f2f2f2" stroke="black" points="6246.48,-2859.7 6246.48,-2926.1 6343.74,-2926.1 6343.74,-2859.7 6246.48,-2859.7"/>
 <text text-anchor="middle" x="6295.11" y="-2909.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Struct&gt;&gt;</text>
 <text text-anchor="middle" x="6295.11" y="-2892.7" font-family="Times,serif" font-size="14.00">Bytes32Slot</text>
 <polyline fill="none" stroke="black" points="6246.48,-2884.5 6343.74,-2884.5 "/>
 <text text-anchor="start" x="6254.48" y="-2867.9" font-family="Times,serif" font-size="14.00">value: bytes32</text>
 </g>
-<!-- 172&#45;&gt;175 -->
+<!-- 184&#45;&gt;187 -->
 <g id="edge66" class="edge">
-<title>172&#45;&gt;175</title>
+<title>184&#45;&gt;187</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6384.23,-2395.39C6356.13,-2530.76 6313.79,-2756.24 6299.51,-2849.52"/>
 <polygon fill="black" stroke="black" points="6296.04,-2849.03 6298.02,-2859.44 6302.97,-2850.06 6296.04,-2849.03"/>
 </g>
-<!-- 176 -->
+<!-- 188 -->
 <g id="node33" class="node">
-<title>176</title>
+<title>188</title>
 <polygon fill="#f2f2f2" stroke="black" points="6361.87,-2859.7 6361.87,-2926.1 6458.35,-2926.1 6458.35,-2859.7 6361.87,-2859.7"/>
 <text text-anchor="middle" x="6410.11" y="-2909.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Struct&gt;&gt;</text>
 <text text-anchor="middle" x="6410.11" y="-2892.7" font-family="Times,serif" font-size="14.00">Uint256Slot</text>
 <polyline fill="none" stroke="black" points="6361.87,-2884.5 6458.35,-2884.5 "/>
 <text text-anchor="start" x="6369.87" y="-2867.9" font-family="Times,serif" font-size="14.00">value: uint256</text>
 </g>
-<!-- 172&#45;&gt;176 -->
+<!-- 184&#45;&gt;188 -->
 <g id="edge67" class="edge">
-<title>172&#45;&gt;176</title>
+<title>184&#45;&gt;188</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6404.79,-2395.39C6402.44,-2530.63 6402.98,-2755.79 6406.44,-2849.23"/>
 <polygon fill="black" stroke="black" points="6402.95,-2849.59 6406.85,-2859.44 6409.94,-2849.3 6402.95,-2849.59"/>
 </g>
-<!-- 177 -->
+<!-- 189 -->
 <g id="node34" class="node">
-<title>177</title>
+<title>189</title>
 <polygon fill="#f2f2f2" stroke="black" points="6476.37,-2859.7 6476.37,-2926.1 6565.85,-2926.1 6565.85,-2859.7 6476.37,-2859.7"/>
 <text text-anchor="middle" x="6521.11" y="-2909.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Struct&gt;&gt;</text>
 <text text-anchor="middle" x="6521.11" y="-2892.7" font-family="Times,serif" font-size="14.00">Int256Slot</text>
 <polyline fill="none" stroke="black" points="6476.37,-2884.5 6565.85,-2884.5 "/>
 <text text-anchor="start" x="6484.37" y="-2867.9" font-family="Times,serif" font-size="14.00">value: int256</text>
 </g>
-<!-- 172&#45;&gt;177 -->
+<!-- 184&#45;&gt;189 -->
 <g id="edge68" class="edge">
-<title>172&#45;&gt;177</title>
+<title>184&#45;&gt;189</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6424.64,-2395.39C6447.13,-2530.76 6489.08,-2756.24 6509.66,-2849.52"/>
 <polygon fill="black" stroke="black" points="6506.29,-2850.44 6511.89,-2859.44 6513.12,-2848.91 6506.29,-2850.44"/>
 </g>
-<!-- 178 -->
+<!-- 190 -->
 <g id="node35" class="node">
-<title>178</title>
+<title>190</title>
 <polygon fill="#f2f2f2" stroke="black" points="6584.31,-2859.7 6584.31,-2926.1 6669.91,-2926.1 6669.91,-2859.7 6584.31,-2859.7"/>
 <text text-anchor="middle" x="6627.11" y="-2909.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Struct&gt;&gt;</text>
 <text text-anchor="middle" x="6627.11" y="-2892.7" font-family="Times,serif" font-size="14.00">StringSlot</text>
 <polyline fill="none" stroke="black" points="6584.31,-2884.5 6669.91,-2884.5 "/>
 <text text-anchor="start" x="6592.31" y="-2867.9" font-family="Times,serif" font-size="14.00">value: string</text>
 </g>
-<!-- 172&#45;&gt;178 -->
+<!-- 184&#45;&gt;190 -->
 <g id="edge69" class="edge">
-<title>172&#45;&gt;178</title>
+<title>184&#45;&gt;190</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6452.82,-2395.15C6486.62,-2473.73 6533.22,-2583.38 6566.11,-2682.8 6584.93,-2739.68 6600.55,-2807.23 6611.82,-2849.84"/>
 <polygon fill="black" stroke="black" points="6608.46,-2850.84 6614.44,-2859.59 6615.22,-2849.02 6608.46,-2850.84"/>
 </g>
-<!-- 179 -->
+<!-- 191 -->
 <g id="node36" class="node">
-<title>179</title>
+<title>191</title>
 <polygon fill="#f2f2f2" stroke="black" points="6687.48,-2859.7 6687.48,-2926.1 6770.74,-2926.1 6770.74,-2859.7 6687.48,-2859.7"/>
 <text text-anchor="middle" x="6729.11" y="-2909.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Struct&gt;&gt;</text>
 <text text-anchor="middle" x="6729.11" y="-2892.7" font-family="Times,serif" font-size="14.00">BytesSlot</text>
 <polyline fill="none" stroke="black" points="6687.48,-2884.5 6770.74,-2884.5 "/>
 <text text-anchor="start" x="6695.48" y="-2867.9" font-family="Times,serif" font-size="14.00">value: bytes</text>
 </g>
-<!-- 172&#45;&gt;179 -->
+<!-- 184&#45;&gt;191 -->
 <g id="edge70" class="edge">
-<title>172&#45;&gt;179</title>
+<title>184&#45;&gt;191</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6491.77,-2395.11C6549.25,-2471.24 6623.8,-2577.98 6670.11,-2682.8 6694.41,-2737.8 6707.92,-2806.37 6716.85,-2849.66"/>
 <polygon fill="black" stroke="black" points="6713.45,-2850.49 6718.91,-2859.57 6720.3,-2849.06 6713.45,-2850.49"/>
 </g>
-<!-- 173&#45;&gt;172 -->
+<!-- 185&#45;&gt;184 -->
 <g id="edge57" class="edge">
-<title>173&#45;&gt;172</title>
+<title>185&#45;&gt;184</title>
 <path fill="none" stroke="black" d="M6089.35,-2859.53C6099.57,-2817.38 6115.52,-2742.09 6143.11,-2682.8 6189.85,-2582.33 6262.03,-2480.05 6319.6,-2404.67"/>
 <polygon fill="black" stroke="black" points="6319.6,-2404.67 6320.08,-2397.47 6326.91,-2395.15 6326.43,-2402.34 6319.6,-2404.67"/>
 </g>
-<!-- 174&#45;&gt;172 -->
+<!-- 186&#45;&gt;184 -->
 <g id="edge58" class="edge">
-<title>174&#45;&gt;172</title>
+<title>186&#45;&gt;184</title>
 <path fill="none" stroke="black" d="M6198.41,-2859.53C6209.4,-2818 6225.42,-2744.04 6246.11,-2682.8 6278.23,-2587.72 6324.08,-2483.89 6359.23,-2406.48"/>
 <polygon fill="black" stroke="black" points="6359.36,-2406.18 6358.21,-2399.06 6364.33,-2395.26 6365.49,-2402.37 6359.36,-2406.18"/>
 </g>
-<!-- 175&#45;&gt;172 -->
+<!-- 187&#45;&gt;184 -->
 <g id="edge59" class="edge">
-<title>175&#45;&gt;172</title>
+<title>187&#45;&gt;184</title>
 <path fill="none" stroke="black" d="M6304.54,-2859.44C6324.18,-2775.72 6368.02,-2549.17 6392.75,-2407.55"/>
 <polygon fill="black" stroke="black" points="6392.81,-2407.21 6389.9,-2400.62 6394.87,-2395.39 6397.78,-2401.99 6392.81,-2407.21"/>
 </g>
-<!-- 176&#45;&gt;172 -->
+<!-- 188&#45;&gt;184 -->
 <g id="edge60" class="edge">
-<title>176&#45;&gt;172</title>
+<title>188&#45;&gt;184</title>
 <path fill="none" stroke="black" d="M6413.37,-2859.44C6417.08,-2775.72 6417.83,-2549.17 6415.63,-2407.55"/>
 <polygon fill="black" stroke="black" points="6415.62,-2407.39 6411.52,-2401.46 6415.42,-2395.39 6419.52,-2401.32 6415.62,-2407.39"/>
 </g>
-<!-- 177&#45;&gt;172 -->
+<!-- 189&#45;&gt;184 -->
 <g id="edge61" class="edge">
-<title>177&#45;&gt;172</title>
+<title>189&#45;&gt;184</title>
 <path fill="none" stroke="black" d="M6518.41,-2859.44C6506.75,-2775.72 6465.91,-2549.17 6437.7,-2407.55"/>
 <polygon fill="black" stroke="black" points="6437.62,-2407.16 6432.52,-2402.06 6435.27,-2395.39 6440.37,-2400.49 6437.62,-2407.16"/>
 </g>
-<!-- 178&#45;&gt;172 -->
+<!-- 190&#45;&gt;184 -->
 <g id="edge62" class="edge">
-<title>178&#45;&gt;172</title>
+<title>190&#45;&gt;184</title>
 <path fill="none" stroke="black" d="M6626.89,-2859.59C6621.04,-2818.13 6604.43,-2744.24 6584.11,-2682.8 6552.76,-2588.04 6508.96,-2483.99 6473.07,-2406.4"/>
 <polygon fill="black" stroke="black" points="6472.89,-2406.03 6466.73,-2402.28 6467.83,-2395.15 6473.99,-2398.9 6472.89,-2406.03"/>
 </g>
-<!-- 179&#45;&gt;172 -->
+<!-- 191&#45;&gt;184 -->
 <g id="edge63" class="edge">
-<title>179&#45;&gt;172</title>
+<title>191&#45;&gt;184</title>
 <path fill="none" stroke="black" d="M6731.26,-2859.57C6728.02,-2817.46 6714.35,-2742.21 6688.11,-2682.8 6643.7,-2582.28 6573.32,-2479.99 6514.44,-2404.63"/>
 <polygon fill="black" stroke="black" points="6514.37,-2404.54 6507.52,-2402.3 6506.95,-2395.11 6513.81,-2397.35 6514.37,-2404.54"/>
 </g>
-<!-- 180 -->
+<!-- 192 -->
 <g id="node37" class="node">
-<title>180</title>
+<title>192</title>
 <polygon fill="#f2f2f2" stroke="black" points="6768.94,-1938.3 6768.94,-2634.3 7427.28,-2634.3 7427.28,-1938.3 6768.94,-1938.3"/>
 <text text-anchor="middle" x="7098.11" y="-2617.7" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="7098.11" y="-2600.9" font-family="Times,serif" font-size="14.00">Strings</text>
@@ -1191,16 +1191,16 @@
 <text text-anchor="start" x="6776.94" y="-1963.3" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;tryParseAddress(input: string, begin: uint256, end: uint256): (success: bool, value: address)</text>
 <text text-anchor="start" x="6776.94" y="-1946.5" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;escapeJSON(input: string): string</text>
 </g>
-<!-- 180&#45;&gt;148 -->
+<!-- 192&#45;&gt;153 -->
 <g id="edge73" class="edge">
-<title>180&#45;&gt;148</title>
+<title>192&#45;&gt;153</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M7102.7,-2634.62C7102.88,-2647.6 7103.05,-2660.46 7103.21,-2673.12"/>
 <polygon fill="black" stroke="black" points="7099.72,-2673.26 7103.35,-2683.22 7106.71,-2673.17 7099.72,-2673.26"/>
 <text text-anchor="start" x="7103.11" y="-2655.8" font-family="Times,serif" font-size="10.00">equal</text>
 </g>
-<!-- 277 -->
+<!-- 294 -->
 <g id="node45" class="node">
-<title>277</title>
+<title>294</title>
 <polygon fill="#f2f2f2" stroke="black" points="6600,-3900.5 6600,-5058.9 6886.22,-5058.9 6886.22,-3900.5 6600,-3900.5"/>
 <text text-anchor="middle" x="6743.11" y="-5042.3" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="6743.11" y="-5025.5" font-family="Times,serif" font-size="14.00">SafeCast</text>
@@ -1272,16 +1272,16 @@
 <text text-anchor="start" x="6608" y="-3925.5" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;toInt256(value: uint256): int256</text>
 <text text-anchor="start" x="6608" y="-3908.7" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;toUint(b: bool): (u: uint256)</text>
 </g>
-<!-- 180&#45;&gt;277 -->
+<!-- 192&#45;&gt;294 -->
 <g id="edge71" class="edge">
-<title>180&#45;&gt;277</title>
+<title>192&#45;&gt;294</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6837.22,-2634.45C6830.07,-2650.43 6823.65,-2666.58 6818.11,-2682.8 6798.55,-2740.12 6775.12,-3388.61 6759.72,-3890.04"/>
 <polygon fill="black" stroke="black" points="6756.21,-3890.27 6759.4,-3900.37 6763.21,-3890.48 6756.21,-3890.27"/>
 <text text-anchor="start" x="6787.11" y="-3130" font-family="Times,serif" font-size="10.00">toUint</text>
 </g>
-<!-- 278 -->
+<!-- 295 -->
 <g id="node46" class="node">
-<title>278</title>
+<title>295</title>
 <polygon fill="#f2f2f2" stroke="black" points="7402.68,-2817.7 7402.68,-2968.1 7723.53,-2968.1 7723.53,-2817.7 7402.68,-2817.7"/>
 <text text-anchor="middle" x="7563.11" y="-2951.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Library&gt;&gt;</text>
 <text text-anchor="middle" x="7563.11" y="-2934.7" font-family="Times,serif" font-size="14.00">SignedMath</text>
@@ -1293,44 +1293,44 @@
 <text text-anchor="start" x="7410.68" y="-2842.7" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;average(a: int256, b: int256): int256</text>
 <text text-anchor="start" x="7410.68" y="-2825.9" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;abs(n: int256): uint256</text>
 </g>
-<!-- 180&#45;&gt;278 -->
+<!-- 192&#45;&gt;295 -->
 <g id="edge72" class="edge">
-<title>180&#45;&gt;278</title>
+<title>192&#45;&gt;295</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M7365.23,-2634.62C7415.55,-2700.05 7463.66,-2762.6 7499.84,-2809.64"/>
 <polygon fill="black" stroke="black" points="7497.13,-2811.85 7506,-2817.64 7502.68,-2807.58 7497.13,-2811.85"/>
 <text text-anchor="start" x="7386.11" y="-2655.8" font-family="Times,serif" font-size="10.00">abs</text>
 </g>
-<!-- 258&#45;&gt;89 -->
+<!-- 275&#45;&gt;100 -->
 <g id="edge74" class="edge">
-<title>258&#45;&gt;89</title>
+<title>275&#45;&gt;100</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M5784.11,-1302.6C5784.11,-1382.01 5784.11,-1468.72 5784.11,-1531.3"/>
 <polygon fill="none" stroke="black" points="5773.61,-1531.66 5784.11,-1561.66 5794.61,-1531.66 5773.61,-1531.66"/>
 </g>
-<!-- 258&#45;&gt;170 -->
+<!-- 275&#45;&gt;181 -->
 <g id="edge75" class="edge">
-<title>258&#45;&gt;170</title>
+<title>275&#45;&gt;181</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6062.17,-1302.35C6113.08,-1341.53 6165.22,-1382.87 6213.11,-1423 6245.32,-1450 6279.15,-1480.35 6310.1,-1508.97"/>
 <polygon fill="black" stroke="black" points="6307.77,-1511.58 6317.48,-1515.81 6312.53,-1506.45 6307.77,-1511.58"/>
-<text text-anchor="start" x="6191.11" y="-1365.9" font-family="Times,serif" font-size="10.00">toShortStringWithFallback</text>
-<text text-anchor="start" x="6191.11" y="-1353.9" font-family="Times,serif" font-size="10.00">toStringWithFallback</text>
+<text text-anchor="start" x="6191.11" y="-1365.9" font-family="Times,serif" font-size="10.00">toShortString</text>
+<text text-anchor="start" x="6191.11" y="-1353.9" font-family="Times,serif" font-size="10.00">toString</text>
 </g>
-<!-- 258&#45;&gt;261 -->
+<!-- 275&#45;&gt;278 -->
 <g id="edge76" class="edge">
-<title>258&#45;&gt;261</title>
+<title>275&#45;&gt;278</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6202.54,-1253.42C6341.33,-1306.01 6496.31,-1365.91 6637.11,-1423 6709.16,-1452.21 6787.04,-1485.21 6857.71,-1515.7"/>
 <polygon fill="black" stroke="black" points="6856.62,-1519.04 6867.18,-1519.79 6859.39,-1512.61 6856.62,-1519.04"/>
 <text text-anchor="start" x="6592.11" y="-1359.9" font-family="Times,serif" font-size="10.00">toTypedDataHash</text>
 </g>
-<!-- 261&#45;&gt;180 -->
+<!-- 278&#45;&gt;192 -->
 <g id="edge77" class="edge">
-<title>261&#45;&gt;180</title>
+<title>278&#45;&gt;192</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M7093.86,-1720.71C7094.28,-1777.14 7094.84,-1851.6 7095.42,-1927.86"/>
 <polygon fill="black" stroke="black" points="7091.92,-1928.17 7095.49,-1938.14 7098.92,-1928.12 7091.92,-1928.17"/>
 <text text-anchor="start" x="7096.11" y="-1874.7" font-family="Times,serif" font-size="10.00">toString</text>
 </g>
-<!-- 274 -->
+<!-- 291 -->
 <g id="node42" class="node">
-<title>274</title>
+<title>291</title>
 <polygon fill="#f2f2f2" stroke="black" points="7558.69,-1578.7 7558.69,-1661.9 7835.53,-1661.9 7835.53,-1578.7 7558.69,-1578.7"/>
 <text text-anchor="middle" x="7697.11" y="-1645.3" font-family="Times,serif" font-size="14.00">&lt;&lt;Interface&gt;&gt;</text>
 <text text-anchor="middle" x="7697.11" y="-1628.5" font-family="Times,serif" font-size="14.00">IERC165</text>
@@ -1338,22 +1338,22 @@
 <text text-anchor="start" x="7566.69" y="-1603.7" font-family="Times,serif" font-size="14.00">External:</text>
 <text text-anchor="start" x="7566.69" y="-1586.9" font-family="Times,serif" font-size="14.00"> &#160;&#160;&#160;&#160;supportsInterface(interfaceId: bytes4): bool</text>
 </g>
-<!-- 272&#45;&gt;274 -->
+<!-- 289&#45;&gt;291 -->
 <g id="edge78" class="edge">
-<title>272&#45;&gt;274</title>
-<path fill="none" stroke="black" stroke-dasharray="5,2" d="M7592.05,-1139C7611.45,-1227.67 7657.57,-1438.53 7681.74,-1549.02"/>
-<polygon fill="none" stroke="black" points="7671.54,-1551.53 7688.21,-1578.59 7692.05,-1547.04 7671.54,-1551.53"/>
+<title>289&#45;&gt;291</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M7601.27,-1139C7618.96,-1227.67 7661.04,-1438.53 7683.09,-1549.02"/>
+<polygon fill="none" stroke="black" points="7672.82,-1551.23 7688.99,-1578.59 7693.41,-1547.12 7672.82,-1551.23"/>
 </g>
-<!-- 275&#45;&gt;162 -->
+<!-- 292&#45;&gt;169 -->
 <g id="edge80" class="edge">
-<title>275&#45;&gt;162</title>
+<title>292&#45;&gt;169</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M7118.27,-3851.58C7100.14,-4016.01 7079.37,-4204.31 7065.36,-4331.32"/>
 <polygon fill="black" stroke="black" points="7061.86,-4331.18 7064.24,-4341.5 7068.82,-4331.94 7061.86,-4331.18"/>
 <text text-anchor="start" x="7116.11" y="-3873" font-family="Times,serif" font-size="10.00">panic</text>
 </g>
-<!-- 276 -->
+<!-- 293 -->
 <g id="node44" class="node">
-<title>276</title>
+<title>293</title>
 <polygon fill="#f2f2f2" stroke="black" points="7211.6,-4421.3 7211.6,-4538.1 7292.62,-4538.1 7292.62,-4421.3 7211.6,-4421.3"/>
 <text text-anchor="middle" x="7252.11" y="-4521.5" font-family="Times,serif" font-size="14.00">&lt;&lt;Enum&gt;&gt;</text>
 <text text-anchor="middle" x="7252.11" y="-4504.7" font-family="Times,serif" font-size="14.00">Rounding</text>
@@ -1363,22 +1363,22 @@
 <text text-anchor="start" x="7219.6" y="-4446.3" font-family="Times,serif" font-size="14.00">Trunc: 2</text>
 <text text-anchor="start" x="7219.6" y="-4429.5" font-family="Times,serif" font-size="14.00">Expand: 3</text>
 </g>
-<!-- 275&#45;&gt;276 -->
+<!-- 292&#45;&gt;293 -->
 <g id="edge81" class="edge">
-<title>275&#45;&gt;276</title>
+<title>292&#45;&gt;293</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M7189.01,-3851.63C7190.78,-3867.98 7192.49,-3884.17 7194.11,-3900 7213,-4084.62 7230.06,-4302.92 7241.5,-4411.03"/>
 <polygon fill="black" stroke="black" points="7238.03,-4411.57 7242.59,-4421.14 7244.99,-4410.82 7238.03,-4411.57"/>
 </g>
-<!-- 275&#45;&gt;277 -->
+<!-- 292&#45;&gt;294 -->
 <g id="edge82" class="edge">
-<title>275&#45;&gt;277</title>
+<title>292&#45;&gt;294</title>
 <path fill="none" stroke="black" stroke-dasharray="5,2" d="M6918.59,-3851.58C6910.23,-3867.7 6902.35,-3883.89 6895.11,-3900 6893.53,-3903.52 6891.96,-3907.07 6890.4,-3910.63"/>
 <polygon fill="black" stroke="black" points="6887.06,-3909.53 6886.31,-3920.1 6893.49,-3912.3 6887.06,-3909.53"/>
 <text text-anchor="start" x="6906.11" y="-3873" font-family="Times,serif" font-size="10.00">toUint</text>
 </g>
-<!-- 276&#45;&gt;275 -->
+<!-- 293&#45;&gt;292 -->
 <g id="edge79" class="edge">
-<title>276&#45;&gt;275</title>
+<title>293&#45;&gt;292</title>
 <path fill="none" stroke="black" d="M7253.23,-4421.14C7249.16,-4317.04 7231.61,-4090.58 7212.11,-3900 7210.89,-3888.12 7209.63,-3876.05 7208.32,-3863.86"/>
 <polygon fill="black" stroke="black" points="7208.28,-3863.56 7203.66,-3858.03 7206.99,-3851.63 7211.61,-3857.17 7208.28,-3863.56"/>
 </g>

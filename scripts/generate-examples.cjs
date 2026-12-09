@@ -7,7 +7,7 @@ const path = require('node:path')
 const projectRoot = path.resolve(__dirname, '..')
 const cliPath = path.join(projectRoot, 'lib', 'sol2uml.js')
 const expectedVersions = {
-    '@openzeppelin/contracts': '5.6.1',
+    '@openzeppelin/contracts': '5.7.0',
     '@account-abstraction/contracts': '0.8.0',
 }
 
@@ -168,6 +168,24 @@ function main() {
             ['--baseContractNames', 'AccessControl'],
             'examples/current/OpenZeppelinAccessControl.svg',
             ['AccessControl', 'IAccessControl'],
+        ),
+    )
+
+    generated.push(
+        classDiagram(
+            fixtureSources,
+            [
+                '--baseContractNames',
+                'ExampleToken',
+                '--hideVariables',
+                '--hideFunctions',
+                '--hideEnums',
+                '--hideStructs',
+                '--hideLibraries',
+                '--hideDepFunctions',
+            ],
+            'examples/current/ExampleTokenInheritance.svg',
+            ['ExampleToken', 'ERC20', 'Ownable', 'Context', 'IERC20'],
         ),
     )
 

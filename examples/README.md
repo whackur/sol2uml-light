@@ -4,9 +4,9 @@
 
 The examples in this section are generated offline from the checked-in source tree and the installed stable dependencies. Rebuild them with `pnpm run examples:build`. The generator uses the built CLI, writes through its output writer, checks installed dependency versions, and fails if an expected SVG or contract is missing.
 
-### OpenZeppelin Contracts 5.6.1
+### OpenZeppelin Contracts 5.7.0
 
-The current OpenZeppelin diagrams use [Contracts 5.6.1](https://github.com/OpenZeppelin/openzeppelin-contracts/tree/v5.6.1/contracts), the stable release pinned for this repository.
+The current OpenZeppelin diagrams use [Contracts 5.7.0](https://github.com/OpenZeppelin/openzeppelin-contracts/tree/v5.7.0/contracts), the release pinned for this repository.
 
 ![OpenZeppelin ERC20](./OpenZeppelinERC20.svg)
 
@@ -14,7 +14,7 @@ The broader package diagram is [OpenZeppelinAll.svg](./OpenZeppelinAll.svg). The
 
 ### Local token, NFT, and vault fixtures
 
-These diagrams are generated from [`tests/contracts/current`](../tests/contracts/current) and the installed OpenZeppelin 5.6.1 dependency. Class diagrams show imported inheritance; storage diagrams show layout derived from the local Solidity source.
+These diagrams are generated from [`tests/contracts/current`](../tests/contracts/current) and the installed OpenZeppelin 5.7.0 dependency. Class diagrams show imported inheritance; storage diagrams show layout derived from the local Solidity source. The [ExampleToken inheritance diagram](./current/ExampleTokenInheritance.svg) hides member lists for a compact overview.
 
 | Fixture                       | Class diagram                                             | Storage diagram                                                    |
 | ----------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------ |
